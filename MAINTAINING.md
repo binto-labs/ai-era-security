@@ -63,13 +63,18 @@ Open items, roughly in priority order. Items 3 to 8 come from the [December 2026
 3. **Detection and incident response.** No rule, pattern or control family. AC-07 and AC-08 sit under records and nobody is assigned to watch. Strongest candidate for a rule 13.
 4. **Data protection and minimisation.** Classification, encryption at rest, retention, and scoping what agents may read.
 5. **Weak controls.** The review lists about twenty controls whose check can be passed on paper, with a suggested rewrite for each. Not yet applied: they're judgement calls.
-6. **Baseline tier is too heavy.** Most tier-B controls assume IT staff. Decide whether to split Baseline or keep the small-organisation edition as the answer.
 7. **Legal duties and framework mapping.** Privacy Act breach notification, Customer and Product Data Act duties, NCSC NZ Minimum Cyber Security Standards, NZISM, ASD Essential Eight, NIST CSF 2.0, FAPI 2.0.
 8. **Cloud and SaaS control plane.** Account structure, root admin, tenant configuration, third-party app consent.
 9. **Benchmark the time targets.** VR-02, CR-01 and EC-02 against current agency directives and sector rules. One VR-02 row is looser than Essential Eight and NZISM.
 10. **Test the catalogue against one real system** and record what didn't survive.
 11. **Worked example:** one agent deployment designed end to end against rules 2, 3, 4, 5, 10 and 12.
 12. **Evidence that process controls work.** No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses. Rule 11's controls rest on agency guidance and incident reasoning.
+
+## Decisions taken
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-12 | Baseline tier stays as one tier. Organisations without IT staff use the small-organisation edition. | Splitting the tier doubles upkeep. The edition already gives an equivalent per rule. Consequence: every new rule needs a section in the edition. |
 
 ## Folders outside the layers
 

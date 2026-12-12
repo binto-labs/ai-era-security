@@ -16,7 +16,7 @@ Each control has an ID, a statement, a tier and a check.
 
 Tiers are cumulative: C includes E and B.
 
-**Baseline has a size limit.** A review found most Baseline controls, as written, assume someone runs IT as a job. Organisations of roughly 50 people or fewer with no IT staff should use the [small-organisation edition](editions/small-organisations.md), which gives a realistic equivalent for each rule. Splitting Baseline into two tiers is an open proposal in [reviews/](../reviews/2026-12-12-v0.1.md).
+**Baseline has a size limit.** A review found most Baseline controls, as written, assume someone runs IT as a job. Organisations of roughly 50 people or fewer with no IT staff should use the [small-organisation edition](editions/small-organisations.md), which gives a realistic equivalent for each rule. Baseline won't be split into two tiers: the edition is the answer for that size.
 
 **Status of this catalogue:** v0.2. The controls are a reasoned starting position. They haven't been tested against a real implementation, and the time targets are proposals. Challenge them.
 
