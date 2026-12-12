@@ -8,7 +8,7 @@ Cut the number of urgent fixes you face, and remove human wait time from the one
 
 ## The problem
 
-The traditional sequence (receive notice, assess exposure, assess business impact, test, get approval, schedule, deploy, verify) has six hand-offs and was designed for a world where exploitation took weeks. The attacker's loop (discover, assess, attempt in parallel, adapt) has none. Defenders with equally good AI are still held back by approvals, dependencies and fear of breaking production.
+The traditional sequence (receive notice, assess exposure, assess business impact, test, get approval, schedule, deploy, verify) has seven hand-offs and was designed for a world where exploitation took weeks. The attacker's loop (discover, assess, attempt in parallel, adapt) has none. Defenders with equally good AI are still held back by approvals, dependencies and fear of breaking production.
 
 So the fix isn't mainly a tooling problem. It's a governance and architecture problem.
 
@@ -56,7 +56,7 @@ Define change classes that don't need case-by-case approval, for example: securi
 
 ## Standards to reach for
 
-- CISA KEV and EPSS for exploitation signals; SSVC for decision-making.
+- CISA KEV and FIRST's EPSS for exploitation signals; SSVC for decision-making.
 - VEX to suppress non-exploitable findings.
 - Progressive delivery practices (canary, blue-green, feature flags).
 - CISA and partner agency guidance on memory-safe roadmaps.

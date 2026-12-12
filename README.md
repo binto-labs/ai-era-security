@@ -22,7 +22,7 @@ There are ten rules. Each rule keeps the same number at every layer.
 flowchart LR
     R["Layer 0<br/>Rule 4<br/><i>Make stolen keys useless</i>"] --> P["Layer 1<br/>Principle P4<br/><i>why, trade-offs</i>"]
     P --> D["Layer 2<br/>Pattern 04<br/><i>design, failure modes</i>"]
-    D --> C["Layer 3<br/>Controls CR-01..07<br/><i>what to build, how to check</i>"]
+    D --> C["Layer 3<br/>Controls CR-01..08<br/><i>what to build, how to check</i>"]
     E["Evidence<br/>theses, incidents"] -.supports.-> P
 ```
 

@@ -127,7 +127,7 @@ Pattern: [06](patterns/06-remediation-speed.md)
 | Internal, known exploited | 7 days | 72 hours |
 | Everything else | 30 days | 14 days |
 
-These are tighter than most current policy. That's deliberate, and it's also unproven. If you can't meet a row, the honest response is to reduce exposure ([AS-04](#as-inventory-and-attack-surface)) or strengthen containment ([CT-](#ct-containment)), not to relax the number quietly.
+Most rows are tighter than much current policy. Not all: ASD Essential Eight and NZISM already ask for critical patches within 48 hours or two days, which is tighter than the 72-hour Baseline row. The targets are deliberate, and they're also unproven. If you can't meet a row, the honest response is to reduce exposure ([AS-04](#as-inventory-and-attack-surface)) or strengthen containment ([CT-](#ct-containment)), not to relax the number quietly.
 
 ## CY: Cryptography
 

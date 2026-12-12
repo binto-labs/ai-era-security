@@ -43,7 +43,7 @@ Supporting rules:
 
 ## Standards to reach for
 
-- OAuth 2.0 DPoP (RFC 9449) and mutual-TLS client authentication (RFC 8705).
+- OAuth 2.0 DPoP (RFC 9449) and mutual-TLS certificate-bound access tokens (RFC 8705).
 - FAPI 2.0 Security Profile.
 - OAuth 2.0 Security Best Current Practice (RFC 9700).
 - Cloud workload identity federation in place of exported service-account keys.

@@ -61,7 +61,7 @@ Detection has the same weakness. Automated intrusions look like bursts of fast, 
 
 ## Standards to reach for
 
-- Transparency-log designs (Certificate Transparency, RFC 9162) as a model for tamper-evidence.
+- Transparency-log designs (Certificate Transparency. RFC 9162 is version 2.0 and Experimental; it obsoletes RFC 6962) as a model for tamper-evidence.
 - OpenTelemetry for consistent trace and event structure, including GenAI semantic conventions *(emerging)*.
-- NIST SP 800-92 for log management.
+- NIST SP 800-92 for log management. The final version dates from 2006. Revision 1 was issued as a draft in October 2023.
 - Privacy Act 2020 (NZ) for handling personal data in records.

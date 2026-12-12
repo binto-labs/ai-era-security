@@ -52,6 +52,6 @@ The same applies to your software supply chain: a compromised dependency, build 
 ## Standards to reach for
 
 - OpenID Federation for trust chains and participant metadata.
-- OpenID Shared Signals Framework and CAEP for pushing revocation and risk events.
+- OpenID Shared Signals Framework for pushing events between organisations, with the CAEP and RISC event profiles. Those profiles cover sessions, credentials and accounts. A participant-level exclusion event is something the ecosystem has to define.
 - SLSA, Sigstore and in-toto for software provenance.
-- IETF SCITT *(emerging)* for transparent supply-chain statements.
+- IETF SCITT for transparent supply-chain statements. The architecture is RFC 9943 (June 2026). It's new, so check tooling maturity before you depend on it.

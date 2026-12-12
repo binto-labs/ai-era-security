@@ -45,7 +45,7 @@ Current agency advice is to keep moving to post-quantum standards. No published 
 ## Standards to reach for
 
 - NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA).
-- Hybrid key exchange in TLS 1.3 (X25519 with ML-KEM-768).
+- Hybrid key exchange in TLS 1.3: X25519MLKEM768 (X25519 with ML-KEM-768), RFC 10024, built on the design in RFC 9954.
 - CycloneDX CBOM for cryptographic inventory.
 - ACME for automated certificate management.
 - National migration guidance: NZISM, ASD, UK NCSC and NIST timelines.

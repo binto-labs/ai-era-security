@@ -74,4 +74,4 @@ A useful test: if an agent has **access to private data**, **exposure to untrust
 - OAuth 2.0 Token Exchange (RFC 8693) for on-behalf-of chains.
 - OWASP guidance for LLM and agentic applications.
 - IETF and OpenID work on agent authorisation *(emerging)*.
-- NZ Customer and Product Data Act and Payments NZ API Centre profiles where the principal is a consumer.
+- NZ Customer and Product Data Act 2025 and the banking standards made under it, where the principal is a consumer. Those standards incorporate the former Payments NZ API Centre specifications. The API Centre closed on 30 September 2026 and MBIE now manages the standards.
