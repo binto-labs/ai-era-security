@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3 (2026-12-12)
+
+- **Rule 13 added:** watch for trouble, rehearse your response. P13, pattern 13, controls DR-01 to DR-14. Closes the top gap from the v0.1 review.
+- **Rule 14 added:** keep less data, guard what you keep. P14, pattern 14, controls DP-01 to DP-14. Weakest part: no study shows holding less reduces loss, and the AI-specific evidence is mostly vendor data.
+- **Sources re-read.** With wider network access, the three v0.2 briefs were checked against opened primaries. 60 findings opened at source, 19 corrected. Every finding now carries an F, P or S marker. ASD and CISA sites still refuse automated readers.
+- **Wording changed after verification:** P11, pattern 11 and T9 (the opened studies show people beat chance slightly, and one found training made staff more susceptible); pattern 12 standards list; T4.
+- **VR-02 tightened.** Benchmarking found three Baseline rows looser than NCSC NZ and UK NCSC guidance: 72 hours to 48, 7 days to 72 hours, 30 days to 14.
+- **CR-06 revised.** It required rotating sender-constrained refresh tokens, which the FAPI 2.0 final profile says not to do.
+- **AC-07 and AC-08 retired**, superseded by DR-08 and DR-11. IDs stay in the table, struck through.
+- **Theses:** T10 (detection and response) and T11 (data as a liability) proposed.
+- **Decision recorded:** Baseline stays one tier. The small-organisation edition covers smaller organisations.
+
 ## 0.2 (2026-12-12)
 
 - **Rule 11 added:** design so one fooled person can't cause serious harm. Principle P11, pattern 11, controls HD-01 to HD-12. Adopted because it's a distinct design idea (identity proves who's at the keyboard, not that what they believe is true) and payment controls had no home. Weakest part: AI's measured share of this fraud is small, and no trial evidence that the process controls work.

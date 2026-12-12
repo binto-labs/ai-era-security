@@ -165,6 +165,30 @@ Supporting evidence and confidence levels are in [evidence/theses.md](../evidenc
 
 → [Pattern 12](patterns/12-protecting-ai-systems.md) · Controls `MS-`
 
+## P13. Watch for trouble. Rehearse your response.
+
+**Why.** Prevention fails somewhere, at every organisation. Published case data put the discovery of an intrusion at days, and the intruder's first moves at minutes to hours, often with a stolen sign-in and often outside working hours. Those figures come from companies that sell detection, so treat the exact numbers with care. Government red-team reports point the same way and add the reason: the alert fired, and nobody acted on it. Records nobody reads (P10) and a recovery plan nobody triggers (P9) don't help. The decisions an incident demands are also the wrong ones to make for the first time under pressure: who may shut a system down, who must be told by law, what to keep as evidence.
+
+**What it means.** Every alert has a named person who receives it and a time by which they look. Coverage hours are a stated decision: who watches at night, or what acts automatically when nobody does. Detection looks for behaviour, starting with identities: unusual sign-ins, new forwarding rules, new admin rights, logging switched off, agents acting out of pattern. Detections are tested to prove they fire and reach someone. A short list of first moves (lock an account, isolate a device, suspend an agent) is authorised in advance, for named people and for automation within limits. A short plan names roles, decision rights, contacts and legal duties to notify, and is kept where an intruder can't reach or destroy it. It's rehearsed at least yearly, and every incident and exercise ends with fixes that have owners. AI can help sort alerts. It doesn't close serious ones alone.
+
+**Trade-off.** Watching costs money every day for something that, on a good day, finds nothing. Round-the-clock cover is beyond most organisations without buying it, and buying it gives an outside party deep access. Automatic containment can take down the business faster than an attacker would: one faulty security update crashed millions of machines. More alerts make things worse, not better. Monitoring people's behaviour is workplace surveillance and needs limits. There's also no study showing that rehearsed organisations do better. The case rests on agency guidance and incident reports.
+
+**You're doing it when** an unannounced test alert at 2 am on a Sunday reaches a person who has the authority to act, they contain it within the time you set, and the people who needed to be told were told on time.
+
+→ [Pattern 13](patterns/13-detection-and-response.md) · Controls `DR-`
+
+## P14. Keep less data. Guard what you keep.
+
+**Why.** Attackers increasingly steal data and threaten to publish it, without locking anything. A backup doesn't help with that. In the large breaches in Australia and New Zealand, much of what was taken was old: identity documents kept after a one-off check, records of former customers, accounts nobody used. Regulators on both sides of the Tasman now treat keeping data too long as a failure in its own right. AI raises the stakes in two ways. Stolen data is cheaper to sift and use. And AI assistants and agents inside the organisation can search everything their user can open, so permissions that were always too broad stop being hidden. The evidence that keeping less reduces harm is agency guidance and incident detail, not controlled studies.
+
+**What it means.** Collect only what a stated purpose needs. Know what you hold, where every copy is, who owns it and when it goes. Delete on a schedule, and make deletion reach backups, test copies, logs and AI stores. Encrypt what remains, keep the keys apart from the data, and give the most sensitive fields their own protection. Grant access by need and by purpose. Set what an agent may read for its task, narrower than what its user may read. Limit and notice bulk reads and exports. Follow the data to suppliers. Prompts, transcripts, embeddings and AI memory are copies of the data and get the same rules.
+
+**Trade-off.** Data you delete can't be used later, and analytics and AI projects want more data, not less. Some records must be kept by law, and rule 10 needs records too, so "delete" needs care. Deleting every copy is hard, and backups that can't be altered can't be edited either. Tight access slows people down and makes agents less useful. Classification schemes are easy to write and rarely followed, so keep them small.
+
+**You're doing it when** you can say, for any kind of personal or confidential data, why you hold it, where every copy is and when it will be deleted. And when a new starter's account, asking your AI assistant, can't find the payroll file.
+
+→ [Pattern 14](patterns/14-data-protection.md) · Controls `DP-`
+
 ---
 
 ## How the principles interact
@@ -180,11 +204,21 @@ They aren't independent. A few dependencies worth knowing before you sequence wo
 - **P11 protects P3.** Agent step-up approvals fail if people approve by habit.
 - **P12 is P1, P5 and P8 applied to a new asset, plus one new idea.** Inventory, containment and supply-chain trust carry over. The new idea is that data which shapes an AI's behaviour needs the same write control as code.
 - **P12 protects the AI. P3 limits what it may do.** You need both. A well-protected model with too much authority is still a risk, and a tightly scoped agent built on a poisoned knowledge base is too.
+- **P13 is what makes P10 and P9 useful.** P10 keeps the records. P9 rebuilds. P13 is the person who reads the first and triggers the second.
+- **P5 buys time for P13.** Compartments turn minutes into hours. Without them, nobody can respond fast enough.
+- **P13 uses the same lever as P6 and P8.** Decide in advance who may act without asking. P6 does it for fixes, P8 for cutting off a partner, P13 for locking an account at 2 am.
+- **P13 needs P2.** You can't spot odd behaviour by an identity that five people share.
+- **P13 watches P3.** Agents are identities to monitor, and a defensive agent is an agent: it gets a narrow grant and an off switch too.
+- **P13 without limits is P6's risk again.** Automatic containment with no ceiling and no undo can take down the business faster than an attacker.
+- **P14 is P1 applied to data, plus one new idea.** The register extends the inventory from systems to what they hold. The new idea is that the cheapest protection is not holding the data at all.
+- **P14 makes P5 and P9 matter less when they fail.** Containment limits where an intruder can go. Holding less limits what's there when they arrive. A backup restores service. It doesn't undo a theft.
+- **P14 narrows what P3 has to defend.** An agent that can read less can leak less, whatever it's tricked into doing.
+- **P14 pulls against P10 and P12.** Records and AI systems both want data kept. Resolve it with stated purposes and keep-until dates, not by exempting them.
+- **P7 gives P14 a deadline.** Encrypted data captured today may be readable later. For data that must stay secret for decades, holding less is the only protection that doesn't depend on the mathematics.
 
 ## What these principles don't solve
 
 - **People being deceived, completely.** P11 limits what one deceived person can do. It doesn't stop deception, and it doesn't protect decisions that never pass through a process.
-- **Noticing and responding.** There's no rule yet for detection and incident response. P10 keeps the records. Nobody is assigned to watch them. See [known gaps](../MAINTAINING.md#known-gaps).
-- **Data itself.** Classification, minimisation and retention of data aren't covered. "Control what leaves" is about network paths.
+- **Data in trained models.** P14 covers data you can find and delete. Once personal data has been used to train a model, there's no reliable way to remove it.
 - **Organisational will.** Most of this is known practice that hasn't been funded.
 - **Small-organisation capacity.** Much of the detail assumes an engineering team. Smaller organisations should mostly buy these properties from providers and ask the questions in [Layer 3](3-controls.md) when they do.

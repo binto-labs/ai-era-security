@@ -294,6 +294,61 @@ You're unlikely to build or train AI. At this size the rule means: know which AI
 
 **Related controls:** [MS-01](../3-controls.md#ms-model-and-ai-system-security) to [MS-04](../3-controls.md#ms-model-and-ai-system-security). The rest of that family is for organisations that host or build AI.
 
+### 13. Watch for trouble. Rehearse your response.
+
+You won't have a security team watching screens. You don't need one. You need three things: alerts that reach a real person, a provider who is allowed to act, and a plan you've walked through once.
+
+**Do this yourself**
+
+- Find out where the warnings go. Sign-in alerts, antivirus alerts, backup failures, bank alerts. Make sure each reaches a person's phone or inbox, and a second person for when the first is away. A shared mailbox nobody opens doesn't count.
+- Decide who's in charge if something happens, and who steps in if they're on holiday. Write both names down.
+- Tell your IT provider, in writing, what they may do without ringing you first: lock an account, sign everyone out, cut a computer off from the network. At 2 am you want them to act, then tell you.
+- Fill in the "if something goes wrong" sheet from rule 9 with the numbers for your IT provider, bank fraud line, insurer and the NCSC. Print it. Keep a copy at home.
+- Know who you'd have to tell. If personal information is exposed and someone could be seriously harmed, you must tell the Privacy Commissioner and the people affected as soon as you practicably can. The Commissioner expects that within about three days. Your insurer and some customers will have their own deadlines.
+- Once a year, spend an hour on a pretend incident. "It's Friday night. Our email has been taken over and invoices with new bank details have gone to customers. What do we do, in what order, and who does it?" Invite your IT provider. Write down what you'd change.
+- If something does happen, keep notes as you go, and don't let anyone wipe a computer until the records have been copied.
+
+**Ask your IT provider or supplier**
+
+| Question | A good answer sounds like |
+|---|---|
+| "Who gets our security alerts, and who looks at them at night and on weekends?" | A named team or service, and an honest answer about hours. "Nobody until Monday" is a real answer. Then ask what happens automatically. |
+| "If you saw one of our accounts being misused at 2 am, what would you do before you reached us?" | "Lock it and sign it out, then ring you." Not "send an email". |
+| "How do I reach you out of hours, and how fast will someone answer?" | A phone number and a time in minutes, in the contract. |
+| "Have you tested that our alerts actually arrive? Can we try one?" | "Yes, let's trigger a test now." |
+| "Do you offer round-the-clock monitoring, or work with a service that does? What does it cost for our size?" | A price per person or device, and a clear list of what they'd do and not do. |
+| "If we had a break-in, would you keep the records before rebuilding anything?" | "Yes. We export the sign-in and activity history first." |
+| "If your own systems were broken into, how and when would we hear?" | A time in hours, and a named contact. See also rule 8. |
+
+**Related controls:** [DR-01](../3-controls.md#dr-detection-and-response) to [DR-07](../3-controls.md#dr-detection-and-response). At this size DR-01 and DR-02 are mostly your provider's job and the questions above are how you check. DR-03 to DR-06 are yours. The evidence that paid monitoring services reduce losses for small organisations comes from the companies that sell them (brief, H3), so treat it as sensible, not proven. For the first hour of a real incident, see [When something goes wrong](#when-something-goes-wrong).
+
+### 14. Keep less data. Guard what you keep.
+
+You probably hold more than you think: old customer files, staff records, copies of driver licences, years of email. If someone breaks in, all of it goes with them, and you have to tell everyone in it. The Privacy Act already says not to keep personal information longer than you need it. At this size the rule means: keep less, know where it is, and check who can see it. Do this before you switch on any AI assistant, because the assistant will find whatever your sharing settings allow.
+
+**Do this yourself**
+
+- Write one page: what personal information you hold, where it lives (including email, laptops and each online service), and who can get at it. Add it to your list from rule 1.
+- Stop keeping copies of identity documents. Check the licence or passport, note that you checked and the date, and delete the scan. Keep it only if a law says you must.
+- Choose a keep-until rule for each kind of record and do a clear-out once a year. Ask your accountant which records the law makes you keep, and for how long.
+- Close accounts and delete files for customers and staff who left long ago, once nothing requires you to keep them.
+- Look at what's shared with "anyone with the link" or "everyone in the organisation" and turn off what shouldn't be.
+- Before turning on an AI assistant, sign in as an ordinary staff member and search for "salary", "password" and a colleague's name. Fix what turns up first.
+- Make sure you could list who to tell, and who would do the telling, if customer information were stolen.
+
+**Ask your IT provider or supplier**
+
+| Question | A good answer sounds like |
+|---|---|
+| "Is every laptop and phone encrypted, and can you show me?" | A report listing each device with encryption on. |
+| "What can a brand-new staff account open on day one?" | A short list, and a test they've actually run. |
+| "Can you give me a report of everything shared publicly or with the whole organisation?" | A report, and an offer to run it every quarter. |
+| "How long do our backups keep things we've deleted?" | A number of days, and the same number every time you ask. |
+| "When we leave a service, how is our data deleted, and will you confirm it in writing?" | A process and a written confirmation. |
+| "Which countries is our customer information stored in?" | A list by service, not "the cloud". |
+
+**Related controls:** [DP-01](../3-controls.md#dp-data-protection) to [DP-08](../3-controls.md#dp-data-protection). DP-09 onward is for organisations that deploy agents, build software or hold large sensitive data sets. For AI tools see also rule 12.
+
 ## Using AI tools safely at this size
 
 Staff are already using AI assistants. Banning them mostly moves the use to personal accounts where you can't see it. Set a few rules and make the safe way the easy way. New Zealand and Australian agencies have published a joint guide for small businesses on this (brief, D1, D2).

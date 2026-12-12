@@ -9,6 +9,8 @@ The manual's rules should be stable. The evidence behind them isn't. This folder
 | [research/human-deception.md](research/human-deception.md) | Topic brief behind rule 11 |
 | [research/securing-ai-systems.md](research/securing-ai-systems.md) | Topic brief behind rule 12 and thesis T4 |
 | [research/small-organisations.md](research/small-organisations.md) | Topic brief behind the small-organisation edition |
+| [research/detection-and-response.md](research/detection-and-response.md) | Topic brief behind rule 13 and thesis T10 |
+| [research/data-protection.md](research/data-protection.md) | Topic brief behind rule 14 and thesis T11 |
 
 ## Evidence tags
 
@@ -29,12 +31,23 @@ A design rule shouldn't depend on a single item tagged `[vendor]`, `[forecast]` 
 
 ## How far sources were checked
 
-Be clear-eyed about this. As of December 2026:
+Every finding in a research brief carries a marker:
+
+| Marker | Meaning |
+|---|---|
+| **F** | The primary was opened and the cited section read |
+| **P** | The publisher's own page was seen only as a search extract |
+| **S** | Secondary coverage only. Always also tagged `[unverified]`. |
+
+Position as of 12 December 2026:
 
 | Material | How it was checked |
 |---|---|
 | 12 December assessment | Not checked. Transcribed from a note whose links were lost. |
-| The three research briefs | Web search only. The research environment couldn't open publishers' sites, so no primary document was read in full. Each brief says which findings came from the publisher's own page (as quoted by search) and which from secondary coverage. |
-| Standards cited in the manual | Number, title and status confirmed by search against publishers' listings. Full texts not opened. |
+| Human deception brief | 17 of 25 in-scope findings opened at source, 7 of those corrected. The pooled deepfake-detection study and the larger phishing-training study are on sites that couldn't be reached. |
+| Securing AI systems brief | 22 of 27 items opened, 7 corrected. The RAND weights report, ENISA and MITRE ATLAS couldn't be opened. |
+| Small organisations brief | 21 of 36 findings opened, 5 corrected. Nothing from ASD could be opened. |
+| Detection and response, data protection briefs | Written with access to primaries. Each lists what was opened. Statute text and regulator sites were not reachable. |
+| Standards cited in patterns 01 to 10 | Number, title and status confirmed by search. A subset opened in full during benchmarking. |
 
-So the strictest reading of the `[unverified]` tag applies widely. The direction of the findings is supported by several independent sources each. The specific numbers are leads to confirm. Re-reading the primaries is the first item in [known gaps](../MAINTAINING.md#known-gaps).
+Two sites refuse automated readers and so remain unread throughout: ASD (cyber.gov.au) and CISA (cisa.gov). Anything attributed to them is at best **P**. A person with a browser can close that gap quickly. It's the first item in [known gaps](../MAINTAINING.md#known-gaps).

@@ -17,7 +17,7 @@ Unfamiliar term? See the [glossary](GLOSSARY.md).
 
 ## How the layers connect
 
-There are twelve rules. Each rule keeps the same number at every layer.
+There are fourteen rules. Each rule keeps the same number at every layer.
 
 ```mermaid
 flowchart LR
@@ -29,7 +29,7 @@ flowchart LR
 
 So if rule 4 matters to you, go to P4, then pattern 04, then the `CR-` controls. Nothing at a lower layer should surprise someone who read the layer above.
 
-## The twelve rules
+## The fourteen rules
 
 1. Know what you have. Remove what you don't need.
 2. Give every person, machine and agent its own identity.
@@ -43,6 +43,8 @@ So if rule 4 matters to you, go to P4, then pattern 04, then the `CR-` controls.
 10. Keep records nobody can quietly change.
 11. Design so one fooled person can't cause serious harm.
 12. Protect the AI itself.
+13. Watch for trouble. Rehearse your response.
+14. Keep less data. Guard what you keep.
 
 ## What this manual is, and isn't
 
@@ -58,14 +60,14 @@ The manual serves two goals that are usually run as separate programmes and shou
 1. **Let legitimate agents work safely.** Identity, delegated authority, narrow permissions, accountability, revocation.
 2. **Make infrastructure hostile to unauthorised agents.** Hardening, isolation, detection, attestation, resilience.
 
-The same building blocks do both jobs. Rules 2, 3, 4, 8 and 10 lean towards the first goal. Rules 1, 5, 6, 7 and 9 lean towards the second. Rules 11 and 12 serve both: one protects the people in the loop, the other protects the AI in it.
+The same building blocks do both jobs. Rules 2, 3, 4, 8 and 10 lean towards the first goal. Rules 1, 5, 6, 7 and 9 lean towards the second. Rules 11 to 14 serve both: they protect the people in the loop, the AI in it, the watch kept over it, and the data underneath it.
 
 ## Status
 
-Version 0.2, December 2026.
+Version 0.3, December 2026.
 
 - **Untested.** No control has been tried against a real system. Time targets and amounts are proposals.
-- **Sources seen through search only.** The research behind rules 11 and 12 and the small-organisation edition was gathered by web search. No primary document was opened in full. Treat figures as leads until someone re-reads the originals. See [evidence/README.md](evidence/README.md#how-far-sources-were-checked).
-- **Reviewed once.** An adversarial review is in [reviews/](reviews/2026-12-12-v0.1.md). Its factual fixes are applied. Its proposals on weak controls and gaps are open.
+- **Sources partly read.** Every research finding is marked as opened at source, seen through search, or secondary only. Two agency sites (ASD and CISA) and all statute text remain unread. See [evidence/README.md](evidence/README.md#how-far-sources-were-checked).
+- **Reviewed once.** An adversarial review of v0.1 is in [reviews/](reviews/2026-12-12-v0.1.md). Its factual fixes and top two gaps are done. Its rewrites of weak controls are open.
 
 See [CHANGELOG.md](CHANGELOG.md).

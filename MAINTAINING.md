@@ -58,17 +58,18 @@ It checks that every relative link and heading anchor in the repository resolves
 
 Open items, roughly in priority order. Items 3 to 8 come from the [December 2026 review](reviews/2026-12-12-v0.1.md), which has the detail.
 
-1. **Re-read the primary sources.** The three research briefs and the standards check were done by web search only. Open each primary, confirm the figures, and re-tag. Until then, numbers in `evidence/research/` are leads. This needs a research environment that can reach government and standards sites.
+1. **Read what the machines couldn't.** ASD (cyber.gov.au) and CISA (cisa.gov) refuse automated readers. Privacy Commissioner, OAIC, legislation and NZISM sites weren't reachable. A person should open the items marked **P** or **S** in `evidence/research/` from those publishers, starting with Essential Eight patch timeframes, the pooled deepfake-detection study, and the Privacy Act wording behind rule 14.
 2. **Bring in the 18 October assessment** so T1 to T6 have their source, and restore links in the 12 December assessment.
-3. **Detection and incident response.** No rule, pattern or control family. AC-07 and AC-08 sit under records and nobody is assigned to watch. Strongest candidate for a rule 13.
-4. **Data protection and minimisation.** Classification, encryption at rest, retention, and scoping what agents may read.
+3. **Detection and incident response.** Closed in v0.3 by rule 13.
+4. **Data protection and minimisation.** Closed in v0.3 by rule 14. Legal duties are covered only as far as search extracts allowed.
 5. **Weak controls.** The review lists about twenty controls whose check can be passed on paper, with a suggested rewrite for each. Not yet applied: they're judgement calls.
 7. **Legal duties and framework mapping.** Privacy Act breach notification, Customer and Product Data Act duties, NCSC NZ Minimum Cyber Security Standards, NZISM, ASD Essential Eight, NIST CSF 2.0, FAPI 2.0.
 8. **Cloud and SaaS control plane.** Account structure, root admin, tenant configuration, third-party app consent.
 9. **Finish benchmarking the time targets.** Done against UK NCSC, NCSC NZ and Cyber Essentials (see `reviews/2026-12-12-benchmarks.md`). Still to compare: ASD Essential Eight and CISA directives, whose sites refused automated access. CR-01, AS-01, EC-02 and VR-01 have no comparable requirement in anything opened.
 10. **Test the catalogue against one real system** and record what didn't survive.
 11. **Worked example:** one agent deployment designed end to end against rules 2, 3, 4, 5, 10 and 12.
-12. **Evidence that process controls work.** No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses. Rule 11's controls rest on agency guidance and incident reasoning.
+12. **Rule count.** Fourteen rules is a lot for a one-page guide. Before adding a fifteenth, consider grouping Layer 0 into three or four headings.
+13. **Evidence that process controls work.** No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses. Rule 11's controls rest on agency guidance and incident reasoning.
 
 ## Decisions taken
 

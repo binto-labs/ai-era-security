@@ -39,7 +39,7 @@ Detection has the same weakness. Automated intrusions look like bursts of fast, 
 - Policy is versioned and reviewed like code.
 - Changes to policy, grants and logging configuration are themselves recorded, and alert.
 
-**Use the records:**
+**Use the records** (who watches and who acts is [pattern 13](13-detection-and-response.md)):
 
 - Baseline normal behaviour per identity. Alert on deviation: new destinations, unusual volume, access outside the grant's usual pattern, activity at machine tempo from a human account.
 - Automated first response for clear signals: suspend the grant, isolate the workload. Humans review after. Defensive AI is useful here for triage and correlation, with people deciding on anything irreversible.

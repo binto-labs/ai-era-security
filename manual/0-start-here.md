@@ -12,9 +12,9 @@ That changes three things:
 - **Scale.** One attacker can run many break-ins at the same time. Small organisations are no longer too small to bother with.
 - **Agents.** We're also putting AI agents inside our own systems, acting on our behalf. An agent with too much access is a risk even when nobody is attacking.
 
-The old approach was: build a wall, watch for trouble, fix things on a schedule. That's too slow now. The new approach is: assume something will get in, and design so that it can't do much, can't go far, and can't hide.
+The old approach was: build a wall, wait for an alarm, fix things on a schedule. That's too slow now. The new approach is: assume something will get in, and design so that it can't do much, can't go far, and can't hide. Then make sure someone is watching and knows what to do.
 
-## The twelve rules
+## The fourteen rules
 
 **1. Know what you have. Remove what you don't need.**
 You can't protect a system you've forgotten about. Old, unused and unpatched systems are where most break-ins start.
@@ -52,6 +52,12 @@ A computer can now copy a voice, a face or a way of writing well enough to fool 
 **12. Protect the AI itself.**
 An AI system can be stolen, swapped for a bad copy, or taught the wrong things. Know where your AI and the information it relies on came from, keep them locked up, and test before you trust. Be careful what you tell an AI that someone else runs: once it's sent, you can't take it back.
 
+**13. Watch for trouble. Rehearse your response.**
+Sooner or later something will get past your defences. Make sure someone is watching for the signs and can act straight away, even in the middle of the night, without waiting for permission. Decide now who does what, who you'll ring and who must be told, and practise it like a fire drill.
+
+**14. Keep less data. Guard what you keep.**
+Nobody can steal information you never collected or have already deleted. So only gather what you need, and clear out what you've finished with. Lock up the rest, know where every copy is, and let each person and each AI helper see only the part their job needs.
+
 ## If you only do three things
 
 | If you are... | Start with |
@@ -61,6 +67,7 @@ An AI system can be stolen, swapped for a bad copy, or taught the wrong things. 
 | Deploying AI agents | Rules 3, 5 and 10 |
 | Running an essential service | Rules 5, 8 and 9 |
 | Paying bills or resetting accounts for others | Rule 11 (ring back on a number you already have before you pay a new account) |
+| Holding customer or patient information | Rule 14 (stop keeping what you don't need, starting with copies of identity documents), rule 4, rule 9 |
 | Using AI tools at work | Rule 12 (agree which tools are allowed and what may go into them), rule 1, rule 4 |
 
 ## Go deeper

@@ -4,7 +4,7 @@
 
 These are the claims about the world that the manual's principles rest on. Each has a confidence level and a statement of what would weaken it. If a thesis falls, revisit the principles that depend on it.
 
-Confidence levels here mirror the 12 December 2026 assessment. T1 to T6 originate in an earlier canonical assessment (18 October 2026) that isn't yet in this repository. T7, T8 and T9 are proposed, not adopted.
+Confidence levels here mirror the 12 December 2026 assessment. T1 to T6 originate in an earlier canonical assessment (18 October 2026) that isn't yet in this repository. T7 to T11 are proposed, not adopted.
 
 | ID | Thesis | Confidence | Trend | Principles that depend on it |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Confidence levels here mirror the 12 December 2026 assessment. T1 to T6 originat
 | T7 | *(proposed)* AI-enabled attacks will cause correlated disruption across essential services | Not yet rated | New | P8, P9 |
 | T8 | *(proposed)* AI-assisted cryptanalysis and quantum computing shorten the assurance life of cryptography | Not yet rated | New | P7 |
 | T9 | *(proposed)* People can't reliably tell real from synthetic voice, video or text, and training doesn't close the gap. Deceiving one person stays a cheap route to serious harm. | Moderate–high for detection and training. Moderate for the AI trend. | New | P11 |
+| T10 | *(proposed)* Some intrusions get past prevention at every organisation. They're found in days and move in minutes to hours. Whether someone is watching, with authority to act and a rehearsed plan, decides how large the loss is. | Not yet rated | New | P13 |
+| T11 | *(proposed)* Data an organisation holds is a standing liability. Theft and exposure of data, more than loss of access, is now the usual lever for extortion and regulatory action. AI lowers the cost of using stolen data and widens what can reach over-shared data. | Moderate–high for the first two sentences. Moderate for the AI trend. | New | P14 |
 
 ## Notes on each
 
@@ -93,6 +95,28 @@ Detail and sources in [research/human-deception.md](research/human-deception.md)
 **Note:** P11 holds without the AI trend. Deception worked before AI. AI lowers its cost.
 
 **Would weaken it:** a replicated field study showing trained staff reliably resist AI-generated lures, or a deployed way to authenticate live voice and video across organisations.
+
+### T10: Detection and response (proposed)
+
+Detail and sources in [research/detection-and-response.md](research/detection-and-response.md).
+
+**For:** every framework read separates detection and response from records and recovery `[government]`; two government red-team reports attribute missed intrusions to people and process, not tools `[government]` `[incident]` `[unverified]`; vendor case data put median discovery at 3 to 14 days and average breakout at 29 minutes `[vendor]`; NCSC NZ says attacks now outpace detection and response `[government]`.
+
+**Against:** the time data are vendors' own cases; no independent time-to-detect dataset was found; the fastest attacks outrun any human response, so containment may matter more; no study shows exercises improve outcomes; defensive automation has caused large outages `[incident]`.
+
+**Would weaken it:** independent data showing that organisations with prevention and containment alone, and no monitoring, lose no more than those with it. Or evidence that automatic response needs no human owner.
+
+### T11: Data as a standing liability (proposed)
+
+Detail and sources in [research/data-protection.md](research/data-protection.md).
+
+**For:** national agency reporting that data theft for extortion is the growing focus `[government]`; agency guidance that puts "keep only essential data" ahead of network measures `[government]`; breach detail showing much of what was taken was old `[incident]` `[vendor]`.
+
+**Against:** no controlled study shows that holding less reduces loss. The headline court and regulator cases on over-retention are undecided. The AI-specific part rests on one provider's incident report, laboratory work and vendor data.
+
+**Note:** P14 holds without the AI sentence.
+
+**Would weaken it:** decided cases or regulator findings showing retention played no part in the scale of the large breaches; independent data showing extortion-by-theft falling back; evidence that workplace assistants rarely surface over-shared data in practice.
 
 ### Principles with no thesis
 
