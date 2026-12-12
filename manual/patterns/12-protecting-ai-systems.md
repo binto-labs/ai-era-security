@@ -120,12 +120,12 @@ If you only use AI tools others run, steps 1 to 5 mostly don't apply. Step 6 doe
 ## Standards to reach for
 
 - ETSI EN 304 223 (baseline cyber security requirements for AI models and systems) and its implementation guide ETSI TR 104 128. A lifecycle structure to organise the work.
-- NIST AI 100-2e2025 (adversarial machine learning taxonomy) for attack and mitigation vocabulary. A 2026 successor is in draft *(emerging)*.
+- NIST AI 100-2e2025 (adversarial machine learning taxonomy) for attack and mitigation vocabulary. A 2026 draft, SP 2400-102, appears to succeed it *(emerging)*.
 - NIST SP 800-218A for secure development of generative AI, alongside the Secure Software Development Framework.
-- NIST Cyber AI Profile (IR 8596) and the COSAiS control overlays for SP 800-53 *(emerging)*.
-- Joint agency guidance co-sealed by NCSC-NZ: "Deploying AI Systems Securely" (2024), "AI Data Security" (2025), and "Engaging with Artificial Intelligence" (2024) for organisations that only use AI.
+- NIST Cyber AI Profile (IR 8596, initial preliminary draft) and the NIST IR 8605 series of control overlays for SP 800-53, in initial public draft since December 2026 *(emerging)*. The overlay series was first announced as COSAiS and its drafts use a new title, so check the current name.
+- Joint agency guidance co-sealed by NCSC-NZ: "Guidelines for secure AI system development" (2023), "Deploying AI Systems Securely" (2024), "AI Data Security" (2025), and "Engaging with Artificial Intelligence" (2024) for organisations that only use AI.
 - OWASP Top 10 for LLM Applications (2026 edition) and MITRE ATLAS for threat modelling and test cases.
-- RAND "Securing AI Model Weights" security levels, for organisations whose weights are a prime asset.
+- RAND "Securing AI Model Weights" security levels, for organisations whose weights are a prime asset. Not opened at source during verification.
 - OpenSSF Model Signing specification and CoSAI "Signing ML Artifacts" *(emerging)*, with Sigstore and SLSA from [pattern 08](08-ecosystem-trust.md).
 - ISO/IEC 42001 for the management system. ISO/IEC 27090 for AI security threats *(emerging: newly published in late 2026, check status)*.
 - EU AI Act Article 15 where high-risk systems are in scope. Application dates have moved, so check them.

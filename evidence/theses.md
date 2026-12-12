@@ -52,7 +52,7 @@ T4 bundles three strands. They have different evidence and matter to different p
 
 **Distillation and extraction through APIs.** Two frontier providers independently reported large-scale campaigns to copy their models through ordinary queries in February 2026, one citing millions of exchanges through thousands of fraudulent accounts `[vendor]`. A government statement to the same effect was reported second-hand `[unverified]`. Confidence that this is happening at scale: moderate to high. Confidence in attribution: low.
 
-**Theft of weights and know-how.** Insider theft of AI trade secrets has been proven in court `[government]` `[incident]`. A published threat model judges state actors capable of stealing weights from most developers `[evaluation]`. No confirmed public theft of frontier model weights was found as of this review.
+**Theft of weights and know-how.** Insider theft of AI trade secrets has been proven in court `[government]` `[incident]`. A published threat model judges some attack routes feasible for state actors and not for others `[evaluation]` `[unverified]` (report not opened). No confirmed public theft of frontier model weights was found as of this review.
 
 **Autonomous replication.** Component capabilities have been shown separately. A fully autonomous, self-hosting, self-spreading system on the public internet is **not established** as of this review.
 
