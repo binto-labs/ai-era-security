@@ -12,8 +12,8 @@ Good architecture authenticates the person at the keyboard. It doesn't check whe
 
 Three things make this worse now:
 
-1. **Recognition has stopped working as proof.** In pooled lab studies people detect synthetic voice, video and text at close to chance. A familiar voice or face on a call proves nothing.
-2. **Training has a small effect.** Large field studies found little or no benefit from the usual annual and embedded phishing training. It's worth doing for reporting. It can't be the main control.
+1. **Recognition has stopped working as proof.** In lab studies people detect synthetic voice, video and text somewhat better than chance at best. In one, listeners took a cloned voice for the real speaker about four times in five. A familiar voice or face on a call proves nothing.
+2. **Training has a small effect.** Large field studies found little benefit from the usual phishing training, and one found voluntary embedded training made staff more susceptible. It's worth doing for reporting. It can't be the main control.
 3. **Tailored deception is cheap.** AI writes a convincing, personalised lure for cents, in any language, at any volume.
 
 The documented losses share a shape. One person, or one call, was enough: a payment approved after a fake video meeting, a password reset after a confident phone call, a remote hire who passed every interview. Evidence is in [evidence/research/human-deception.md](../../evidence/research/human-deception.md).
@@ -118,7 +118,7 @@ Keep it, and change its job. Teach the process, not fake-spotting: which request
 - WebAuthn / passkeys, so that staff requests and approvals come from a phishing-resistant sign-in.
 - CISA guidance on phishing-resistant MFA and number matching for push approvals.
 - CISA and partner advisory AA23-320A (Scattered Spider), for help-desk attack techniques to test against.
-- ASD "Preventing business email compromise", and CERT NZ and Own Your Online guidance on business email compromise and invoice scams, for callback and two-person practice.
+- ASD "Preventing business email compromise", and CERT NZ and Own Your Online guidance on business email compromise and invoice scams, for callback practice. Two-person approval for payments is long-standing financial control practice. No opened agency page was found that states it.
 - UK NCSC and NCSC NZ guidance on help-desk password reset processes (2025).
 - Email authentication: SPF, DKIM and DMARC. Reported as updated by the IETF in May 2026. Check the current RFC numbers before you cite them. It stops exact-domain spoofing only.
 - Your bank's dual authorisation, payee verification (Confirmation of Payee in NZ) and payment-limit features. Turn them on.

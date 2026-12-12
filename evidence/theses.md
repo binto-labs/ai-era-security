@@ -86,9 +86,9 @@ Governance theses. They influence which standards the manual points at more than
 
 Detail and sources in [research/human-deception.md](research/human-deception.md).
 
-**For:** pooled studies put human deepfake detection near chance `[evaluation]`; two large field studies found awareness training changes behaviour only slightly `[evaluation]`; documented losses where one deceived, legitimately signed-in person was enough `[incident]`; national agencies report payment redirection as a leading cause of reported loss `[government]`.
+**For:** a pooled study puts human deepfake detection near chance `[evaluation]` `[unverified]` (primary not opened); an opened study found listeners labelled AI voices correctly about 60% of the time and took a clone for the real speaker about 80% of the time `[evaluation]`; one opened field study found voluntary embedded phishing training made staff more susceptible, and a larger one, not opened, found little effect from annual training `[evaluation]`; documented losses where one deceived, legitimately signed-in person was enough `[incident]`; national agencies report payment redirection as a leading cause of reported loss `[government]`.
 
-**Against:** in the one official dataset found, losses tagged as AI-related were a small share of the total `[government]` `[unverified]`. That figure is a floor, since it relies on victims knowing AI was used. No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses.
+**Against:** in the one official dataset found, losses tagged as AI-related were a small share of the total `[government]`. That figure is a floor, since it relies on victims knowing AI was used. No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses.
 
 **Note:** P11 holds without the AI trend. Deception worked before AI. AI lowers its cost.
 
