@@ -2,7 +2,7 @@
 
 *Up: [Layer 0: Start here](../0-start-here.md). For organisations of 1 to 50 people with no security staff: the owner or office manager, and the outside IT provider who supports them. Plain English. About 20 minutes.*
 
-*Last reviewed: 12 December 2026. Status: first draft. The evidence behind it is in the [research brief](../../evidence/research/small-organisations.md), and every item there still needs checking against its original source. Letters and numbers like "A4" below point to findings in that brief.*
+*Last reviewed: 12 December 2026. Status: first draft. The evidence behind it is in the [research brief](../../evidence/research/small-organisations.md), and the government sources there were checked against the originals on 12 December 2026. The rest still need checking. Letters and numbers like "A4" below point to findings in that brief.*
 
 ## Why a separate edition
 
@@ -93,7 +93,7 @@ An AI agent is an AI tool that doesn't only answer questions. It does things: re
 |---|---|
 | "What exactly can this AI tool reach in our email and files?" | A specific list. "Only the shared sales folder, read-only." Not "whatever you can". |
 | "Can it send, pay or delete without asking a person first?" | "No. It drafts and a person approves." Or a clear setting you can see. |
-| "If it reads a document or email with hidden instructions in it, what stops it obeying them?" | "Limits outside the AI itself: it can't reach other data or send things out." Not "the AI is trained to ignore that". Agencies treat this as an unsolved problem (brief, D3). |
+| "If it reads a document or email with hidden instructions in it, what stops it obeying them?" | "Limits outside the AI itself: it can't reach other data or send things out." Not "the AI is trained to ignore that". Agencies list hidden instructions as a known way to attack AI agents, and say never to give an agent broad or unrestricted access (brief, D3). |
 | "How do I switch it off and remove its access?" | One place, one step, shown to you. |
 
 **Related controls:** [AG-01](../3-controls.md#ag-agent-authority), [AG-03](../3-controls.md#ag-agent-authority), [AG-05](../3-controls.md#ag-agent-authority), [AG-06](../3-controls.md#ag-agent-authority), [AG-07](../3-controls.md#ag-agent-authority), [AG-08](../3-controls.md#ag-agent-authority), [AG-09](../3-controls.md#ag-agent-authority). You can't build most of these. You can refuse tools that don't offer them.
@@ -378,10 +378,10 @@ Don't wait until you're sure. Acting early on a false alarm costs an hour. Actin
 | Who | When | How |
 |---|---|---|
 | Your bank | Any payment or account fraud. First call. | The number on your card or statement. |
-| National Cyber Security Centre (NCSC) | Any cyber incident. Reporting is free, and they can advise. | Report at [ncsc.govt.nz/report](https://www.ncsc.govt.nz/report/). Phone help was listed as 0800 114 115 when we checked in December 2026. Confirm it on their website. |
+| National Cyber Security Centre (NCSC) | Any cyber incident. Reporting is free, and they can advise. | Report at [ncsc.govt.nz/report](https://www.ncsc.govt.nz/report/). Phone 0800 114 115, free within New Zealand, 7am to 7pm Monday to Friday, closed public holidays. |
 | Own Your Online | Plain guidance for small businesses, from the NCSC. | [ownyouronline.govt.nz/business](https://ownyouronline.govt.nz/business) |
 | Police | Someone is in danger or a crime is in progress: 111. Otherwise report through the NZ Police website. | [police.govt.nz](https://www.police.govt.nz/) |
-| Office of the Privacy Commissioner | Personal information was exposed and it could cause someone serious harm. You must notify, as soon as you practicably can. | The NotifyUs tool at [privacy.org.nz](https://www.privacy.org.nz/responsibilities/privacy-breaches/report-a-breach/) |
+| Office of the Privacy Commissioner | Personal information was exposed and it could cause someone serious harm. You must notify, as soon as you practicably can. Own Your Online says no later than 72 hours after you become aware. | The NotifyUs tool at [privacy.org.nz](https://www.privacy.org.nz/responsibilities/privacy-breaches/report-a-breach/) |
 | Your insurer | If you have cyber cover. Many policies need early notice, and some provide a response team. | Your policy documents. |
 
 Scammers have pretended to be the NCSC on the phone. If someone rings you claiming to be from an agency or your bank, hang up and call back on a number you looked up yourself.
@@ -398,6 +398,6 @@ Scammers have pretended to be the NCSC on the phone. If someone rings you claimi
 - **Legal advice.** Privacy law, contracts and sector rules (health, finance, education) add duties we haven't covered.
 - **Insurance advice.** Insurers increasingly ask for the actions in the short version, but we found only sales material on exactly what they require (brief, B7). Ask your broker.
 - **Product recommendations.** We don't name tools. Your provider should, and should explain why.
-- **Proof.** The actions here are what the agencies agree on. The numbers behind them are weaker than they sound, and the sources still need checking in full. See the [research brief](../../evidence/research/small-organisations.md) for what's known and what isn't.
+- **Proof.** The actions here are what the agencies agree on. The numbers behind them are weaker than they sound, and not every source has been checked in full. See the [research brief](../../evidence/research/small-organisations.md) for what's known and what isn't.
 - **Staff training.** Agencies recommend it and we don't argue. We haven't said how, because we didn't find good evidence on what works at this size.
 - **Businesses with special risks.** If you hold very sensitive data, run equipment that controls physical things, or supply a critical service, this edition is a floor, not a ceiling.

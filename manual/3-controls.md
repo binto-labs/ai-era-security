@@ -82,7 +82,7 @@ Pattern: [04](patterns/04-credentials.md)
 | CR-03 | Private keys for signing, token binding and workload identity are non-exportable (TPM, enclave, HSM, KMS). | E | Key store configuration. |
 | CR-04 | No secrets in source, images, config files or prompts. Scanning blocks commits and builds. | B | Scanner in pipeline. Recent block events exist. |
 | CR-05 | Credentials never enter model context. Tools or proxies attach them. | E | Inspect agent transcripts. No credential material. |
-| CR-06 | Refresh tokens are sender-constrained and rotated on use. Reuse triggers revocation. | E | Reuse test. |
+| CR-06 | Refresh tokens are sender-constrained. Where they can't be, they're rotated on use and reuse triggers revocation. (Revised December 2026: the FAPI 2.0 final profile tells servers not to rotate sender-constrained refresh tokens.) | E | Replay a refresh token from another client. Refused. |
 | CR-07 | Unavoidable static secrets are vaulted, brokered, auto-rotated, and listed with owner and end date. | B | Exception register. |
 | CR-08 | Canary credentials are planted and alert on use. Cloud and AI-service keys have spend and anomaly alerts. | E | Canary test fires an alert. |
 
@@ -125,11 +125,11 @@ Pattern: [06](patterns/06-remediation-speed.md)
 | Situation | Baseline | Critical tier |
 |---|---|---|
 | Internet-facing, known exploited | 24 hours | 4 hours |
-| Internet-facing, not yet known exploited, critical severity | 72 hours | 24 hours |
-| Internal, known exploited | 7 days | 72 hours |
-| Everything else | 30 days | 14 days |
+| Internet-facing, not yet known exploited, critical severity | 48 hours | 24 hours |
+| Internal, known exploited | 72 hours | 48 hours |
+| Everything else | 14 days | 14 days |
 
-Most rows are tighter than much current policy. Not all: ASD Essential Eight and NZISM already ask for critical patches within 48 hours or two days, which is tighter than the 72-hour Baseline row. The targets are deliberate, and they're also unproven. If you can't meet a row, the honest response is to reduce exposure ([AS-04](#as-inventory-and-attack-surface)) or strengthen containment ([CT-](#ct-containment)), not to relax the number quietly.
+These were benchmarked in December 2026 against what could be opened: UK NCSC vulnerability management guidance, NCSC NZ's Minimum Cyber Security Standards (which quote NZISM's two-day patching guidance) and Cyber Essentials. Three Baseline rows were looser than those and were tightened so that no row is looser than them. The 4-hour Critical-tier figure is tighter than anything found and has no precedent. ASD Essential Eight and CISA directives couldn't be opened, so they're not compared. One difference of basis: these targets count from credible notice of the flaw. The frameworks count from patch release. Detail in [reviews/2026-12-12-benchmarks.md](../reviews/2026-12-12-benchmarks.md). The targets are deliberate, and they're also unproven. If you can't meet a row, the honest response is to reduce exposure ([AS-04](#as-inventory-and-attack-surface)) or strengthen containment ([CT-](#ct-containment)), not to relax the number quietly.
 
 ## CY: Cryptography
 

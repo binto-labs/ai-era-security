@@ -65,7 +65,7 @@ Open items, roughly in priority order. Items 3 to 8 come from the [December 2026
 5. **Weak controls.** The review lists about twenty controls whose check can be passed on paper, with a suggested rewrite for each. Not yet applied: they're judgement calls.
 7. **Legal duties and framework mapping.** Privacy Act breach notification, Customer and Product Data Act duties, NCSC NZ Minimum Cyber Security Standards, NZISM, ASD Essential Eight, NIST CSF 2.0, FAPI 2.0.
 8. **Cloud and SaaS control plane.** Account structure, root admin, tenant configuration, third-party app consent.
-9. **Benchmark the time targets.** VR-02, CR-01 and EC-02 against current agency directives and sector rules. One VR-02 row is looser than Essential Eight and NZISM.
+9. **Finish benchmarking the time targets.** Done against UK NCSC, NCSC NZ and Cyber Essentials (see `reviews/2026-12-12-benchmarks.md`). Still to compare: ASD Essential Eight and CISA directives, whose sites refused automated access. CR-01, AS-01, EC-02 and VR-01 have no comparable requirement in anything opened.
 10. **Test the catalogue against one real system** and record what didn't survive.
 11. **Worked example:** one agent deployment designed end to end against rules 2, 3, 4, 5, 10 and 12.
 12. **Evidence that process controls work.** No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses. Rule 11's controls rest on agency guidance and incident reasoning.

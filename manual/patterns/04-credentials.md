@@ -30,7 +30,7 @@ Supporting rules:
 ## Decisions you have to make
 
 - **Token lifetime.** Shorter is safer and more load on the issuer. Decide what happens when the issuer is unavailable: fail closed for high-value actions.
-- **Refresh tokens.** Long-lived by nature. Bind them to the client key and rotate on every use.
+- **Refresh tokens.** Long-lived by nature. Bind them to the client key. Rotate on use only where binding isn't possible.
 - **Legacy.** Some systems only speak static keys. Put a broker in front and record the exception with an owner and an end date.
 
 ## How it goes wrong
