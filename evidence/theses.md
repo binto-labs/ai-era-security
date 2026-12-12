@@ -4,18 +4,19 @@
 
 These are the claims about the world that the manual's principles rest on. Each has a confidence level and a statement of what would weaken it. If a thesis falls, revisit the principles that depend on it.
 
-Confidence levels here mirror the 12 December 2026 assessment. T1 to T6 originate in an earlier canonical assessment (18 October 2026) that isn't yet in this repository. T7 and T8 are proposed, not adopted.
+Confidence levels here mirror the 12 December 2026 assessment. T1 to T6 originate in an earlier canonical assessment (18 October 2026) that isn't yet in this repository. T7, T8 and T9 are proposed, not adopted.
 
 | ID | Thesis | Confidence | Trend | Principles that depend on it |
 |---|---|---|---|---|
 | T1 | Offensive capability is advancing faster than organisations can harden | Moderate–high | ↑ | P1, P5, P6, P9 |
 | T2 | Agents cross control boundaries, including without malicious direction | High | ↑ | P3, P5, P10 |
 | T3 | Capable open-weight models spread advanced capability beyond provider control | High for selected capabilities | ↑ | P3, P5, P8 |
-| T4 | Distillation, theft and replication of models | Moderate | Concern rising | P5, P8 |
+| T4 | Distillation, theft and replication of models | Moderate | Concern rising | P5, P8, P12 |
 | T5 | Governance is converging across jurisdictions | High | ↑ | Standards choices throughout |
 | T6 | Safety regulation and incumbency | Low–moderate | Unchanged | None directly |
 | T7 | *(proposed)* AI-enabled attacks will cause correlated disruption across essential services | Not yet rated | New | P8, P9 |
 | T8 | *(proposed)* AI-assisted cryptanalysis and quantum computing shorten the assurance life of cryptography | Not yet rated | New | P7 |
+| T9 | *(proposed)* People can't reliably tell real from synthetic voice, video or text, and training doesn't close the gap. Deceiving one person stays a cheap route to serious harm. | Moderate–high for detection and training. Moderate for the AI trend. | New | P11 |
 
 ## Notes on each
 
@@ -47,7 +48,19 @@ Confidence levels here mirror the 12 December 2026 assessment. T1 to T6 originat
 
 ### T4: Distillation, theft and replication
 
-Detail to be brought across from the October assessment. Component capabilities for autonomous replication have been shown separately. A fully autonomous, self-hosting, self-spreading system on the public internet is **not established** as of this review.
+T4 bundles three strands. They have different evidence and matter to different people. Detail is in [research/securing-ai-systems.md](research/securing-ai-systems.md).
+
+**Distillation and extraction through APIs.** Two frontier providers independently reported large-scale campaigns to copy their models through ordinary queries in February 2026, one citing millions of exchanges through thousands of fraudulent accounts `[vendor]`. A government statement to the same effect was reported second-hand `[unverified]`. Confidence that this is happening at scale: moderate to high. Confidence in attribution: low.
+
+**Theft of weights and know-how.** Insider theft of AI trade secrets has been proven in court `[government]` `[incident]`. A published threat model judges state actors capable of stealing weights from most developers `[evaluation]`. No confirmed public theft of frontier model weights was found as of this review.
+
+**Autonomous replication.** Component capabilities have been shown separately. A fully autonomous, self-hosting, self-spreading system on the public internet is **not established** as of this review.
+
+**Caveat:** provider reports describe abuse of their own services and can't be independently checked. One provider states extraction is mainly a risk to model developers, not to ordinary users.
+
+**Design consequence:** for most organisations T4 isn't about protecting their own weights. It means capability leaves provider control faster than expected (reinforcing T3), and it means the AI providers they depend on are high-value targets holding their data. P12 depends on it for organisations that train or offer models.
+
+**Would weaken it:** evidence that providers detect and stop extraction before useful capability transfers, or independent audits showing weight security at frontier developers meets the higher published security levels.
 
 ### T5 and T6
 
@@ -68,6 +81,22 @@ Governance theses. They influence which standards the manual points at more than
 **Caveat:** agencies state current post-quantum standards aren't threatened by published research.
 
 **Note:** P7 holds even if T8 is wrong. Implementation flaws and the known quantum timeline already justify agility.
+
+### T9: Human deception (proposed)
+
+Detail and sources in [research/human-deception.md](research/human-deception.md).
+
+**For:** pooled studies put human deepfake detection near chance `[evaluation]`; two large field studies found awareness training changes behaviour only slightly `[evaluation]`; documented losses where one deceived, legitimately signed-in person was enough `[incident]`; national agencies report payment redirection as a leading cause of reported loss `[government]`.
+
+**Against:** in the one official dataset found, losses tagged as AI-related were a small share of the total `[government]` `[unverified]`. That figure is a floor, since it relies on victims knowing AI was used. No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses.
+
+**Note:** P11 holds without the AI trend. Deception worked before AI. AI lowers its cost.
+
+**Would weaken it:** a replicated field study showing trained staff reliably resist AI-generated lures, or a deployed way to authenticate live voice and video across organisations.
+
+### Principles with no thesis
+
+P2 (identity) and P4 (credentials) don't depend on any thesis above. They rest on long-standing practice and on incident reporting in the assessments. That's a gap in the argument, not in the rules. A thesis on credential theft as the leading entry route would close it.
 
 ## Scorecard for forecasts
 

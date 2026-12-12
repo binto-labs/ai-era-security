@@ -4,6 +4,7 @@
 1. Every relative Markdown link points at a file that exists.
 2. Every #anchor points at a heading that exists in the target file.
 3. Every control prefix named in the principles has a section in the catalogue.
+4. The number of rules is the same in every layer.
 
 No dependencies. Exit code 1 on any failure.
 """
@@ -68,6 +69,18 @@ def main() -> int:
     for prefix in sorted(set(re.findall(r"Controls `([A-Z]{2})-`", principles))):
         if not re.search(rf"^## {prefix}: ", controls, re.M):
             errors.append(f"manual/1-principles.md: control prefix {prefix}- has no section in 3-controls.md")
+
+    start = (ROOT / "manual" / "0-start-here.md").read_text(encoding="utf-8")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    counts = {
+        "Layer 0 rules": len(re.findall(r"^\*\*\d+\. ", start, re.M)),
+        "Layer 1 principles": len(re.findall(r"^## P\d+\. ", principles, re.M)),
+        "Layer 2 pattern pages": len(list((ROOT / "manual" / "patterns").glob("[0-9][0-9]-*.md"))),
+        "Layer 3 control sections": len(re.findall(r"^## [A-Z]{2}: ", controls, re.M)),
+        "README rule list": len(re.findall(r"^\d+\. ", readme.split("## What this manual is")[0], re.M)),
+    }
+    if len(set(counts.values())) != 1:
+        errors.append(f"rule count differs between layers: {counts}")
 
     for error in errors:
         print(error)

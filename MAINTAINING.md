@@ -26,7 +26,7 @@ Changes that start from implementation experience go the other way: fix the cont
 
 ## Rules for content
 
-- **Keep the numbering.** Rule N, principle PN, pattern N and its control prefix stay aligned. Adding an eleventh rule means adding all four layers.
+- **Keep the numbering.** Rule N, principle PN, pattern N and its control prefix stay aligned. Adding a rule means adding all four layers.
 - **Control IDs are permanent.** Retire an ID, don't reuse it.
 - **Layer 0 stays plain.** No acronyms, no product names, no standards. If a twelve-year-old couldn't follow it, rewrite it.
 - **No surprises going down.** A lower layer adds detail. It doesn't add new ideas the layer above didn't hint at.
@@ -52,17 +52,29 @@ Run before committing:
 python3 tools/check_links.py
 ```
 
-It checks that every relative link and heading anchor in the repository resolves, and that every control prefix referenced in the principles exists in the catalogue. The same check runs in CI.
+It checks that every relative link and heading anchor in the repository resolves, and that every control prefix referenced in the principles exists in the catalogue, and that the rule count is the same in every layer. The same check runs in CI.
 
 ## Known gaps
 
-Open items for future versions, roughly in priority order:
+Open items, roughly in priority order. Items 3 to 8 come from the [December 2026 review](reviews/2026-12-12-v0.1.md), which has the detail.
 
-1. Bring the 18 October assessment into `evidence/` so T1–T6 have their source.
-2. Restore source links in the 12 December assessment.
-3. Test the control catalogue against one real system and record what didn't survive.
-4. Map controls to NZISM, ASD Essential Eight, NIST CSF 2.0 and FAPI 2.0.
-5. A small-organisation edition of Layer 3: what to ask a provider, in plain language.
-6. Human-factor defences (AI-enabled phishing, voice cloning, deepfakes), currently only touched on in ID-02.
-7. Securing the AI systems themselves: model supply chain, training data, model theft (links to T4).
-8. Worked example: one agent deployment designed end to end against rules 2, 3, 4, 5 and 10.
+1. **Re-read the primary sources.** The three research briefs and the standards check were done by web search only. Open each primary, confirm the figures, and re-tag. Until then, numbers in `evidence/research/` are leads. This needs a research environment that can reach government and standards sites.
+2. **Bring in the 18 October assessment** so T1 to T6 have their source, and restore links in the 12 December assessment.
+3. **Detection and incident response.** No rule, pattern or control family. AC-07 and AC-08 sit under records and nobody is assigned to watch. Strongest candidate for a rule 13.
+4. **Data protection and minimisation.** Classification, encryption at rest, retention, and scoping what agents may read.
+5. **Weak controls.** The review lists about twenty controls whose check can be passed on paper, with a suggested rewrite for each. Not yet applied: they're judgement calls.
+6. **Baseline tier is too heavy.** Most tier-B controls assume IT staff. Decide whether to split Baseline or keep the small-organisation edition as the answer.
+7. **Legal duties and framework mapping.** Privacy Act breach notification, Customer and Product Data Act duties, NCSC NZ Minimum Cyber Security Standards, NZISM, ASD Essential Eight, NIST CSF 2.0, FAPI 2.0.
+8. **Cloud and SaaS control plane.** Account structure, root admin, tenant configuration, third-party app consent.
+9. **Benchmark the time targets.** VR-02, CR-01 and EC-02 against current agency directives and sector rules. One VR-02 row is looser than Essential Eight and NZISM.
+10. **Test the catalogue against one real system** and record what didn't survive.
+11. **Worked example:** one agent deployment designed end to end against rules 2, 3, 4, 5, 10 and 12.
+12. **Evidence that process controls work.** No controlled study was found showing callbacks, dual approval or cooling-off periods reduce losses. Rule 11's controls rest on agency guidance and incident reasoning.
+
+## Folders outside the layers
+
+| Path | Purpose |
+|---|---|
+| `manual/editions/` | The same rules cut for one audience. Must not introduce rules of its own. |
+| `evidence/research/` | Topic briefs. Revisable, unlike dated assessments. |
+| `reviews/` | Adversarial reviews and rule proposals, dated. A record of what was challenged and why a rule was adopted. |

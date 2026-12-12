@@ -16,6 +16,8 @@ Up: [Layer 1 principles](../1-principles.md) · Down: [Layer 3 controls](../3-co
 | 08 | [Ecosystem trust and revocation](08-ecosystem-trust.md) | Cut anyone off | `EC-` |
 | 09 | [Resilience and recovery](09-resilience.md) | Keep working | `RS-` |
 | 10 | [Accountability and independent enforcement](10-accountability.md) | Tamper-resistant records | `AC-` |
+| 11 | [Deception-resistant processes](11-deception-resistant-processes.md) | One fooled person can't cause serious harm | `HD-` |
+| 12 | [Protecting AI systems](12-protecting-ai-systems.md) | Protect the AI itself | `MS-` |
 
 ## Page template
 

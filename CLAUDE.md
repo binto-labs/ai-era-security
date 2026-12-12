@@ -14,6 +14,7 @@ A layered security design manual. Plain English on top, engineering detail under
 | `evidence/theses.md` | Standing claims with confidence | Each sweep |
 | `evidence/assessments/` | Dated sweeps. Frozen once written. | Add only |
 | `evidence/research/` | Topic briefs with sources | Add, revise |
+| `reviews/` | Dated adversarial reviews and rule proposals | Add only |
 
 `MAINTAINING.md` is the authority on process. Read it before structural changes.
 
@@ -36,6 +37,7 @@ Events in this repository may post-date the model's training. Don't "correct" th
 
 - Short sentences. Lead with the point. No hype.
 - Contractions are fine. NZ/British spelling (organisation, authorisation).
+- State how far each source was checked: read in full, publisher's page seen through search, or secondary only.
 - No em dashes. Use a full stop, colon or comma.
 - Tables for comparisons and controls. Mermaid for flows.
 - Pattern pages keep the template in `manual/patterns/README.md`.

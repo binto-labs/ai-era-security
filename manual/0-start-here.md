@@ -14,7 +14,7 @@ That changes three things:
 
 The old approach was: build a wall, watch for trouble, fix things on a schedule. That's too slow now. The new approach is: assume something will get in, and design so that it can't do much, can't go far, and can't hide.
 
-## The ten rules
+## The twelve rules
 
 **1. Know what you have. Remove what you don't need.**
 You can't protect a system you've forgotten about. Old, unused and unpatched systems are where most break-ins start.
@@ -46,6 +46,12 @@ Plan for services to go down. Have another way to do the important things, and p
 **10. Keep records nobody can quietly change.**
 When something goes wrong you need to know what happened. Keep logs of actions where an intruder, or an agent, can't edit them.
 
+**11. Design so one fooled person can't cause serious harm.**
+A computer can now copy a voice, a face or a way of writing well enough to fool almost anyone. So don't count on people spotting fakes. For anything that matters, like paying money or resetting a password, check through a second route you already trust, and make it take two people.
+
+**12. Protect the AI itself.**
+An AI system can be stolen, swapped for a bad copy, or taught the wrong things. Know where your AI and the information it relies on came from, keep them locked up, and test before you trust. Be careful what you tell an AI that someone else runs: once it's sent, you can't take it back.
+
 ## If you only do three things
 
 | If you are... | Start with |
@@ -54,6 +60,8 @@ When something goes wrong you need to know what happened. Keep logs of actions w
 | Building software | Rules 2, 4 and 6 |
 | Deploying AI agents | Rules 3, 5 and 10 |
 | Running an essential service | Rules 5, 8 and 9 |
+| Paying bills or resetting accounts for others | Rule 11 (ring back on a number you already have before you pay a new account) |
+| Using AI tools at work | Rule 12 (agree which tools are allowed and what may go into them), rule 1, rule 4 |
 
 ## Go deeper
 

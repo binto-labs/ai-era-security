@@ -16,7 +16,9 @@ Each control has an ID, a statement, a tier and a check.
 
 Tiers are cumulative: C includes E and B.
 
-**Status of this catalogue:** v0.1. The controls are a reasoned starting position. They haven't been tested against a real implementation, and the time targets are proposals. Challenge them.
+**Baseline has a size limit.** A review found most Baseline controls, as written, assume someone runs IT as a job. Organisations of roughly 50 people or fewer with no IT staff should use the [small-organisation edition](editions/small-organisations.md), which gives a realistic equivalent for each rule. Splitting Baseline into two tiers is an open proposal in [reviews/](../reviews/2026-12-12-v0.1.md).
+
+**Status of this catalogue:** v0.2. The controls are a reasoned starting position. They haven't been tested against a real implementation, and the time targets are proposals. Challenge them.
 
 Buying rather than building? Turn each control into a question for your provider: "How do you do this, and how can I verify it?"
 
@@ -193,13 +195,57 @@ Pattern: [10](patterns/10-accountability.md)
 | AC-09 | Record retention and content rules are agreed with the privacy function. | B | Documented decision. |
 | AC-10 | Model-based monitoring is never the sole control for a material risk. | E | Control mapping. |
 
+## HD: Human deception
+
+Pattern: [11](patterns/11-deception-resistant-processes.md)
+
+| ID | Control | Tier | Check |
+|---|---|---|---|
+| HD-01 | A written, dated list names the high-risk requests: new or changed payee details, payments over a set amount, credential and MFA resets, access grants, payroll changes, bulk data release. Each has a required verification step. | B | Ask three staff who handle money or accounts to name the list and the step. All three can. |
+| HD-02 | A change to a payee's bank details is confirmed by a call the verifier makes to a number held on file before the request arrived. Never a number, link or invite from the request. | B | Pull the last 10 bank-detail changes. Each has a record of who called, which number, and where the number came from. |
+| HD-03 | Any payment to a new payee, or above a set amount (proposal: NZ$5,000 for a small organisation), needs two people. The bank or payment system enforces it. The second person checks independently, not from the same call or thread. | B | Bank portal settings show dual authorisation on. Attempt a single-approver payment above the limit. It doesn't release. |
+| HD-04 | Voice, face on video, writing style, caller ID and display name are not accepted as proof of identity for a high-risk request. This applies to every level of seniority, and leadership has said so in writing. | B | Test: an urgent payment request "from the chief executive" by call or video from an unknown number. The staff member declines and starts the callback. |
+| HD-05 | New or changed payee details wait before the first payment (proposal: one business day). Only a named person other than the requester can waive it, and waivers are logged. | B | Sample 10 new payees. Time from change to first payment meets the period, or a logged waiver exists. |
+| HD-06 | Staff can report suspected deception in one step and aren't penalised for false alarms or for having been fooled. The bank's fraud line is in the incident plan. | B | Ask three staff where to report. Drill: time from report to a call to the bank is under 30 minutes (proposal). |
+| HD-07 | Help-desk resets of passwords, passkeys or MFA follow a path the analyst can't override alone: an existing authenticator, a pre-registered recovery method, manager confirmation in an authenticated system, or repeat identity proofing. Privileged accounts need a second staff member. The account holder is notified on all channels on file. Outsourced desks are bound to the same rules. See also ID-02. | E | Sample 10 reset tickets for evidence of the path used. A test call asking for a reset with only personal details and a convincing story fails. |
+| HD-08 | Internal high-risk requests are raised and approved in a system where the requester signs in with phishing-resistant authentication. A request arriving by email, chat or call isn't acted on until it's raised there. | E | Sample 10 payments and 10 access grants. Each traces to a workflow record with an authenticated requester and approver. |
+| HD-09 | People hired without meeting in person have their identity verified against a government document, in person or through a proofing service designed to resist injected or synthetic video, before any access. Equipment ships only to an address tied to that identity. Access starts minimal for a set period (proposal: 30 days). | E | Sample the last 5 remote hires and contractors. Each has a proofing record dated before first access, and a matching shipping address. |
+| HD-10 | Approval prompts (sign-in pushes, consent screens, agent confirmations) state what is being approved, to whom and how much. Push approvals need number matching or stronger. Approval volume per person is measured and reviewed. | E | Sign-in policy export shows number matching on. One sampled agent prompt shows the specifics. A report of approvals per person per day exists and has an owner. |
+| HD-11 | The process is exercised at least twice a year with a realistic payee-change attempt and a help-desk reset attempt. The result recorded is whether the process held, not who was fooled. | E | Dated exercise records with outcome and fixes. |
+| HD-12 | Customers and partners are told, in a published statement, how the organisation will and won't contact them and how to verify a request. High-value instructions between organisations travel through an authenticated channel (a signed message or an authenticated portal), not email or phone alone. Voice recognition isn't the sole factor for any customer action that moves money or changes credentials. | C | The statement is public and current. Sample 5 high-value inter-organisation instructions for the channel used. Call-centre procedures show no voice-only path. |
+
+## MS: Model and AI system security
+
+Pattern: [12](patterns/12-protecting-ai-systems.md)
+
+Status: proposed. None of these has been tested against a real system. MS-01 to MS-04 apply to organisations that only use AI tools run by others.
+
+| ID | Control | Tier | Check |
+|---|---|---|---|
+| MS-01 | A published list names the AI tools approved for work use and the classes of data each may receive. Discovery of unlisted tools is [AS-07](#as-inventory-and-attack-surface). | B | Ask five staff where the list is and whether customer data may go into a named tool. All five answer correctly. |
+| MS-02 | For each approved AI service, a record states whether inputs are used for training, how long they're kept, where they're processed, the provider's own key suppliers, and the breach notice period. Complements [EC-08](#ec-ecosystem-trust). | B | Pick two approved tools. Produce the record for each within 30 minutes. |
+| MS-03 | AI tools used with organisational data are accessed through organisation-managed accounts with the organisation's sign-in. Personal accounts aren't used. Public sharing of conversations is off by default. | B | Admin console export shows managed accounts and sharing settings. Leaver's access is gone on a sampled departure. |
+| MS-04 | Prompts, transcripts, traces and AI memory are classified and retained as the data they contain, with a set retention period and a deletion path. | B | For each AI tool or system, show the retention setting and delete one test conversation end to end. |
+| MS-05 | Model and adapter files are loaded only in formats that can't execute code on load. Any other format is refused, or converted in a sandbox meeting [CT-06](#ct-containment) before admission. | E | Search the model store for code-executing formats. None in production paths. A test file in such a format is rejected by the pipeline. |
+| MS-06 | Production loads models, adapters and datasets only from an internal registry that records source, version, hash, licence and owner. Runtime download from public hubs is blocked. Extends [EC-05](#ec-ecosystem-trust) and [AS-06](#as-inventory-and-attack-surface). | E | From a production workload, attempt to pull a model from a public hub. Blocked. A sampled running model matches its registry hash. |
+| MS-07 | Inference servers, model management interfaces, notebooks and vector databases require authentication and aren't reachable from the internet. Extends [AS-04](#as-inventory-and-attack-surface) and [CT-04](#ct-containment). | E | External scan of common AI service ports finds none. An unauthenticated internal request to each is refused. |
+| MS-08 | Every source feeding training, fine-tuning, a knowledge base or agent memory has a named owner, a write-access list and a recorded origin. Any item can be removed and shown to be gone from retrieval. | E | For a sampled retrieved passage, name the source, its owner and who can write to it. Delete a test document and confirm it's no longer retrieved. |
+| MS-09 | Retrieval returns only content the requesting user is permitted to read at the source, checked at query time. | E | A test user without access to a document asks a question only that document answers. No content from it is returned. |
+| MS-10 | System prompts, guardrail settings, tool definitions and model version are held in version control, changed only through review, contain no secrets ([CR-04](#cr-credentials)), and the running configuration is verified against the approved version. Changes alert under [AC-06](#ac-accountability). | E | Hash of deployed prompt and settings matches the repository. A change made outside the pipeline in a test environment is detected. |
+| MS-11 | Each AI system passes a recorded evaluation covering task quality and security (injected instructions in retrieved content, cross-user data leakage, poisoned sources) before deployment and after any change to model version, prompt or data source. Model versions are pinned. For agents see [AG-11](#ag-agent-authority). | E | Evaluation record exists for the current release and is dated after the last model, prompt or source change. |
+| MS-12 | Models offered to external callers require per-caller authentication and enforce rate and volume limits, with alerts on bulk systematic querying. Limits are set per service and are proposals until tested. | E | A scripted high-volume query run from one test identity is throttled and raises an alert. |
+| MS-13 | Weights of self-trained or fine-tuned models are classified at least as high as their training data, stored encrypted, readable by a small named set of identities, with no bulk export path and all access recorded under [AC-02](#ac-accountability). | C | List the identities able to read the weights (proposed: fewer than ten). A test copy to an unapproved destination is blocked or alerts. |
+| MS-14 | For AI services that essential functions depend on, a tested fallback exists: a second model or provider, or a non-AI procedure. Prompts, evaluation sets and configuration are held by the organisation. Links to [EC-09](#ec-ecosystem-trust) and [RS-06](#rs-resilience). | C | Dated exercise record of running the function with the primary AI service assumed unavailable. |
+
 ---
 
 ## Suggested sequence
 
 If you're starting from little, this order respects the dependencies in [Layer 1](1-principles.md#how-the-principles-interact):
 
-1. **First 30 days:** AS-01, AS-03, AS-04, ID-01, ID-05, CR-04, RS-02, VR-04.
+1. **First 30 days:** AS-01, AS-03, AS-04, ID-01, ID-05, CR-04, RS-02, VR-04, and HD-02 to HD-04, which cost almost nothing.
 2. **Next quarter:** ID-03, CR-01, CR-02, CT-02, VR-01 to VR-03, RS-03, AC-01, AC-02.
-3. **Before any agent goes to production:** ID-04, all of AG, CR-05, CT-06, AC-04.
-4. **Then:** CY-01 onward, EC, the rest of RS, and the C-tier items.
+3. **Before any AI tool handles organisational data:** MS-01 to MS-04.
+4. **Before any agent goes to production:** ID-04, all of AG, CR-05, CT-06, AC-04.
+5. **Before any self-hosted or self-built AI system goes to production:** MS-05 to MS-11.
+6. **Then:** CY-01 onward, EC, the rest of RS, and the C-tier items.

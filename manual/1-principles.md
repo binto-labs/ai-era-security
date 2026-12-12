@@ -141,6 +141,30 @@ Supporting evidence and confidence levels are in [evidence/theses.md](../evidenc
 
 → [Pattern 10](patterns/10-accountability.md) · Controls `AC-`
 
+## P11. Design so one fooled person can't cause serious harm.
+
+**Why.** People can't reliably tell a synthetic voice, face or message from a real one. In pooled studies they do little better than chance. Large field studies show the usual awareness training changes behaviour only slightly. Meanwhile the costly incidents have a common shape: one person believed a call, an email or a video meeting, and that was enough to move money, reset an account or hire an impostor. Most of this still works without AI. AI makes it cheaper and more convincing.
+
+**What it means.** Decide which requests could cause serious harm: payments to new or changed accounts, credential resets, access grants, bulk data release, remote hires. For those, recognising someone's voice, face or writing style is never proof. The request is verified on a second channel that was agreed in advance and that the verifier starts. A second person approves, checking independently. Changes to who gets paid wait before they take effect. Approval prompts are kept rare and specific so people read them. Training teaches the process and how to report. It doesn't carry the risk.
+
+**Trade-off.** Friction and delay on exactly the tasks people want done quickly, and some awkwardness in checking up on the boss. Small teams may not have a second person to hand. The cost is real, so keep the high-risk list short.
+
+**You're doing it when** a perfect imitation of your chief executive, on a live video call, asking for an urgent payment to a new account, would fail. And the person who refused would be thanked.
+
+→ [Pattern 11](patterns/11-deception-resistant-processes.md) · Controls `HD-`
+
+## P12. Protect the AI itself.
+
+**Why.** An AI system is a new kind of asset with new ways to fail. Its behaviour is set by data as much as by code: a small number of planted documents can change what a model or a knowledge base says, and tests have shown such changes are hard to detect or remove afterwards. Model files from public sources have carried malicious code. Self-hosted AI servers are found open on the internet in their thousands. Providers report large-scale attempts to copy their models through ordinary queries. And every prompt sent to an outside service is a copy of your data in someone else's logs.
+
+**What it means.** Treat four things as assets: the model, everything that shapes its behaviour (training data, knowledge sources, memory, prompts and settings), the infrastructure that runs it, and the information sent through it. Each has an owner and a known origin. Only named parties can write to what shapes behaviour. Models enter through one gate and are tested before use and after change. AI infrastructure is never open by default. Staff know which AI tools are approved and what may go into them, and you know what each provider does with it.
+
+**Trade-off.** Friction and false comfort. Approved lists and gates slow people down, and if the approved tool is worse they'll go around it. Provenance and scanning show where a model came from, not that it's honest, so they can reassure more than they should. Strong protection of weights is expensive and matters to few organisations.
+
+**You're doing it when** you can say, for any AI system you rely on, where the model came from, who can change what it knows and how it's instructed, when it was last tested, and what data goes to whom.
+
+→ [Pattern 12](patterns/12-protecting-ai-systems.md) · Controls `MS-`
+
 ---
 
 ## How the principles interact
@@ -152,9 +176,15 @@ They aren't independent. A few dependencies worth knowing before you sequence wo
 - **P6 without P9 is dangerous.** Fast change with no rollback and no tested recovery turns a security improvement into an availability risk.
 - **P5 buys time for P6.** Containment is what makes "hours" survivable.
 - **P8 is P3 at ecosystem scale.** Same idea, bigger blast radius.
+- **P11 leans on P2 and P4.** Second-channel checks and authenticated request systems only work if sign-in is phishing-resistant.
+- **P11 protects P3.** Agent step-up approvals fail if people approve by habit.
+- **P12 is P1, P5 and P8 applied to a new asset, plus one new idea.** Inventory, containment and supply-chain trust carry over. The new idea is that data which shapes an AI's behaviour needs the same write control as code.
+- **P12 protects the AI. P3 limits what it may do.** You need both. A well-protected model with too much authority is still a risk, and a tightly scoped agent built on a poisoned knowledge base is too.
 
 ## What these principles don't solve
 
-- **People being deceived.** AI-generated phishing and voice cloning get around good architecture. P2 and P4 reduce the damage. They don't remove it.
+- **People being deceived, completely.** P11 limits what one deceived person can do. It doesn't stop deception, and it doesn't protect decisions that never pass through a process.
+- **Noticing and responding.** There's no rule yet for detection and incident response. P10 keeps the records. Nobody is assigned to watch them. See [known gaps](../MAINTAINING.md#known-gaps).
+- **Data itself.** Classification, minimisation and retention of data aren't covered. "Control what leaves" is about network paths.
 - **Organisational will.** Most of this is known practice that hasn't been funded.
 - **Small-organisation capacity.** Much of the detail assumes an engineering team. Smaller organisations should mostly buy these properties from providers and ask the questions in [Layer 3](3-controls.md) when they do.
